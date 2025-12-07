@@ -4,37 +4,44 @@
     width: 450px;
     height: 450px;
     background-color: #444444;
+    gap: 10px;
 }
 
 .sub_container {
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
+    gap: 10px;
 }
 
 .sub_sub_container {
     display: flex;
+    gap: 10px;
 }
 
-.cell {
-    margin: 5px;
+.sub_sub_sub_container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 .sub2_container {
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
+    gap: 10px;
   }
 
 .row {
     display: flex;
     flex-wrap: wrap;
+    gap: 10px;
 }
 
 .element-1 {
     background-color: #ef4444;
     width: 100px;
-    height: 300px;
+    height: 320px;
 }
 
 .element-2 {
@@ -52,7 +59,7 @@
 .element-4 {
     background-color: #22c55e;
     width: 100px;
-    height: 200px;
+    height: 210px;
 }
 
 .element-5 {
@@ -64,7 +71,7 @@
 
 .element-6 {
     background-color: #06b6d4;
-    width: 200px;
+    width: 210px;
     height: 100px;
 }
 
@@ -95,5 +102,5 @@
 .element-11 {
     background-color: #a855f7;
     width: 100px;
-    height: 200px;
+    height: 210px;
 }
